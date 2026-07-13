@@ -1,0 +1,28 @@
+{
+  "batch_size": 4,
+  "dataset": "elephant",
+  "entropy_mode": null,
+  "epochs": 80,
+  "hparams": {
+    "artigo2_source_config_id": "20260607_213612_ba9849c153",
+    "artigo2_source_config_path": "/home/gustavo_augusto/projects/artigo 2/results/hopfield_pooling/elephant/20260607_213612_ba9849c153/config.json",
+    "dropout": 0.25,
+    "hidden_dim": 64,
+    "learning_rate": 0.001,
+    "normalize_patterns": true,
+    "num_heads": 1,
+    "num_queries": 1,
+    "scaling": 1.0,
+    "update_steps": 1,
+    "weight_decay": 0.0
+  },
+  "lambda_entropy": 0.0,
+  "learnable_beta": false,
+  "method": "hopfield_pooling_original",
+  "model_family": "hopfield_pooling",
+  "patience": 15,
+  "run_id": "seed42_9e966ae95107",
+  "seed": 42,
+  "split_policy": "fixed_artigo2",
+  "split_sha256": "cc74770ba347f8b8bf89286623bf2544fba0d937fe70768a0030019f707a47c3"
+}

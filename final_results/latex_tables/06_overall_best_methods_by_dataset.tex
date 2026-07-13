@@ -1,0 +1,26 @@
+\begin{tabular}{lllrrlrr}
+\toprule
+dataset & metric & best_method & best_mean & best_std & second_best_method & second_best_mean & difference_best_minus_second \\
+\midrule
+elephant & auc & hopfield_pooling_class_aware_k2 & 0.9520 & 0.0222 & hopfield_pooling_class_aware_k2_threshold_calibrated & 0.9520 & 0.0000 \\
+elephant & average_precision & hopfield_pooling_class_aware_k2 & 0.9483 & 0.0226 & hopfield_pooling_class_aware_k2_threshold_calibrated & 0.9483 & 0.0000 \\
+elephant & balanced_accuracy & hopfield_pooling_class_aware_k2_margin & 0.9167 & 0.0478 & hopfield_pooling_class_aware_k4_threshold_calibrated & 0.8833 & 0.0333 \\
+elephant & f1 & hopfield_pooling_class_aware_k2_margin & 0.9163 & 0.0510 & hopfield_pooling_class_aware_k4_threshold_calibrated & 0.8920 & 0.0242 \\
+fox & auc & hopfield_pooling_class_aware_k4 & 0.6947 & 0.0538 & hopfield_pooling_class_aware_k4_threshold_calibrated & 0.6947 & 0.0000 \\
+fox & average_precision & hopfield_pooling_class_aware_k4 & 0.6885 & 0.0766 & hopfield_pooling_class_aware_k4_threshold_calibrated & 0.6885 & 0.0000 \\
+fox & balanced_accuracy & hopfield_pooling_class_aware_k4_threshold_calibrated & 0.6467 & 0.0773 & hopfield_pooling_learnable_beta & 0.6233 & 0.0233 \\
+fox & f1 & hopfield_pooling_class_aware_k1_threshold_calibrated & 0.6602 & 0.0622 & hopfield_pooling_class_aware_k4_threshold_calibrated & 0.6544 & 0.0057 \\
+musk1 & auc & hopfield_pooling_class_aware_k1 & 0.9735 & 0.0305 & hopfield_pooling_class_aware_k1_threshold_calibrated & 0.9735 & 0.0000 \\
+musk1 & average_precision & hopfield_pooling_class_aware_k1 & 0.9746 & 0.0298 & hopfield_pooling_class_aware_k1_threshold_calibrated & 0.9746 & 0.0000 \\
+musk1 & balanced_accuracy & hopfield_pooling_class_aware_k1 & 0.8071 & 0.0828 & hopfield_pooling_class_aware_k2 & 0.7857 & 0.0214 \\
+musk1 & f1 & hopfield_pooling_class_aware_k1 & 0.8421 & 0.0599 & hopfield_pooling_class_aware_k2 & 0.8295 & 0.0126 \\
+musk2 & auc & hopfield_pooling_class_aware_k2_margin_diversity & 0.9950 & 0.0081 & hopfield_pooling_learnable_beta & 0.9933 & 0.0017 \\
+musk2 & average_precision & hopfield_pooling_class_aware_k2_margin_diversity & 0.9929 & 0.0115 & hopfield_pooling_learnable_beta & 0.9891 & 0.0037 \\
+musk2 & balanced_accuracy & hopfield_pooling_class_aware_k2_threshold_calibrated & 0.9567 & 0.0568 & hopfield_pooling_threshold_calibrated & 0.9317 & 0.0250 \\
+musk2 & f1 & hopfield_pooling_class_aware_k2_threshold_calibrated & 0.9403 & 0.0744 & hopfield_pooling_threshold_calibrated & 0.9062 & 0.0341 \\
+tiger & auc & hopfield_pooling_entropy_regularized & 0.8967 & 0.0251 & hopfield_pooling_class_aware_k2 & 0.8956 & 0.0011 \\
+tiger & average_precision & hopfield_pooling_entropy_regularized & 0.8825 & 0.0424 & hopfield_pooling_class_aware_k2_margin & 0.8771 & 0.0055 \\
+tiger & balanced_accuracy & hopfield_pooling_threshold_calibrated & 0.8267 & 0.0306 & hopfield_pooling_class_aware_k2_threshold_calibrated & 0.8233 & 0.0033 \\
+tiger & f1 & hopfield_pooling_threshold_calibrated & 0.8365 & 0.0255 & hopfield_pooling_class_aware_k1_threshold_calibrated & 0.8290 & 0.0075 \\
+\bottomrule
+\end{tabular}
