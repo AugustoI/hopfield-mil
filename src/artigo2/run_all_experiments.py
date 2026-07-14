@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 import argparse
 import itertools
 import logging
@@ -137,7 +141,7 @@ def config_to_command(config: dict[str, Any], args: argparse.Namespace) -> list[
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Run multiple MIL experiments.")
     parser.add_argument("--preset", choices=PRESETS.keys(), default="quick")
-    parser.add_argument("--datasets", nargs="+", choices=DATASETS, default=None)
+    parser.add_argument("--datasets", nargs="+", default=None)
     parser.add_argument("--methods", nargs="+", choices=METHODS, default=None)
     parser.add_argument("--epochs", type=int, default=None)
     parser.add_argument("--hidden-dims", nargs="+", type=int, default=None)

@@ -9,6 +9,7 @@ data/raw/**/*
 data/processed/**/*
 !data/raw/
 !data/raw/*/
+!data/raw/*/*/
 !data/processed/
 !data/processed/*/
 !data/raw/**/.gitkeep
@@ -32,3 +33,4 @@ logs_artigo3*/
 *.pt
 *.npz
 *.npy
+nohup.out

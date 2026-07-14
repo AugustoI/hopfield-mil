@@ -13,6 +13,7 @@ from torch import nn
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "src" / "artigo3"))
 
 from config import DATASETS  # noqa: E402
 from entropy_analysis import association_entropy, entropy_regularized_loss  # noqa: E402

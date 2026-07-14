@@ -11,6 +11,7 @@ from torch import nn
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "src" / "artigo3"))
 
 from class_aware_analysis import (  # noqa: E402
     attention_overlap,

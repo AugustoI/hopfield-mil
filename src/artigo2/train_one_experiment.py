@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 import argparse
 import time
 from pathlib import Path
@@ -358,7 +362,7 @@ def run_experiment(args: argparse.Namespace) -> Path:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Train one MIL experiment.")
-    parser.add_argument("--dataset", required=True, choices=DATASETS)
+    parser.add_argument("--dataset", required=True)
     parser.add_argument("--method", required=True, choices=METHODS)
     parser.add_argument("--processed-root", type=Path, default=PROCESSED_DATA_DIR)
     parser.add_argument("--results-dir", type=Path, default=RESULTS_DIR)

@@ -3,9 +3,11 @@ numpy
 pandas
 scipy
 scikit-learn
+scikit-image
 matplotlib
 tqdm
 h5py
+kagglehub
 
 # Install the official Hopfield layers package separately:
 # pip install git+https://github.com/ml-jku/hopfield-layers@f56f929c95b77a070ae675ea4f56b6d54d36e730
